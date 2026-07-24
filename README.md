@@ -55,6 +55,7 @@ This project demonstrates how Tableau can be used to create interactive dashboar
 ## 👨‍💻 Author
 
 **RITIK ASHOKDAS**
+SIKKIM MANIPAL INSTITURE OF TECHNOLOGY
 
 GitHub: https://github.com/ritikoo7
 
